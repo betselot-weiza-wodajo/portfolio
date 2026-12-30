@@ -106,7 +106,7 @@ export default function Skills() {
   }, []);
 
   // Card component
-   // Card component (replace your current Card)
+  // Card component (replace your current Card)
   const Card = ({ name, accent, id }) => (
     <button
       ref={(r) => (cardRefs.current[id] = r)}
@@ -241,9 +241,8 @@ export default function Skills() {
       {/* Modal overlay */}
       <div
         aria-hidden={openSkill ? "false" : "true"}
-        className={`fixed inset-0 z-50 flex items-center justify-center transition-opacity duration-300 ${
-          openSkill ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
-        }`}
+        className={`fixed inset-0 z-50 flex items-center justify-center transition-opacity duration-300 ${openSkill ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+          }`}
       >
         <div
           className="absolute inset-0 bg-black/60 backdrop-blur-sm"
